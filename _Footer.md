@@ -1,0 +1,1 @@
+RedScarf is an open-source simulation environment composed by a front-end (redscarf repository itself) and back-end (the simulation engine - snocs repository) developed at Univali - University of Vale do Itajaí.
